@@ -1,0 +1,15 @@
+{
+  "controls": [
+    {"id": "CTRL-01", "title": "Access review for production roles"},
+    {"id": "CTRL-02", "title": "Backup restore test"},
+    {"id": "CTRL-03", "title": "Central log retention"},
+    {"id": "CTRL-04", "title": "Vulnerability remediation window"},
+    {"id": "CTRL-05", "title": "Incident response exercise"}
+  ],
+  "evidence": [
+    {"id": "E-001", "title": "Quarterly access review export", "covers": ["CTRL-01"], "collected": "2026-11-15", "validity_days": 120},
+    {"id": "E-002", "title": "Restore test notes", "covers": ["CTRL-02"], "collected": "2025-06-01", "validity_days": 180},
+    {"id": "E-003", "title": "Log retention configuration export", "covers": ["CTRL-03", "CTRL-33"], "collected": "2026-10-02", "validity_days": 365},
+    {"id": "E-004", "title": "Scanner screenshot, unlabelled", "covers": [], "collected": "2026-12-01"}
+  ]
+}
